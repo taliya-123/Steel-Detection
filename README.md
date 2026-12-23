@@ -1,10 +1,9 @@
-# ForgeInspect: steel surface defect detection
+#  steel surface defect detection
 
 A YOLOv8 object detector for hot-rolled steel surface defects. It finds and labels six defect types on the NEU-DET dataset: crazing, inclusion, patches, pitted surface, rolled-in scale and scratches.
 
 This repo holds the training and evaluation pipeline, the trained weights, the exact data split and the results. It also holds a live webcam app and a detailed-analysis tool. A web dashboard around the model (inspection logs, defect analytics, PDF reports) is being rebuilt and is not part of this repo yet.
 
-![Validation predictions](results/train-8/val_batch0_pred.jpg)
 
 ## Results
 
